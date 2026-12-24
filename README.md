@@ -1,7 +1,9 @@
 # PythagorasClcltr
 
 **A scientific and algebraic calculator developed in Python.**
+## Download
 
+[**Download PythagorasClcltr v1.0.0**](https://github.com/samuelyoshimi0-byte/PythagorasClcltr/releases/latest)
 A mathematical calculator designed to bring essential and advanced mathematical tools together in one application.
 
 ### Features
